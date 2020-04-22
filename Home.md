@@ -1,6 +1,5 @@
-# Knowledge centralisation
+# Home
 
+## Documentation 👩‍💻
 
-
-## Technical documentation 👩‍💻
-
+[Design thinking](https://github.com/bfamchon/electron-mirror-cast/wiki/design-thinking)
